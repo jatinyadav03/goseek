@@ -1,0 +1,8 @@
+# Run the search engine with: docker compose up --build
+# (needs data/index.gob: run `make crawl index` first, or use the committed one)
+services:
+  goseek:
+    build: .
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

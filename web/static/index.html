@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>goseek</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header id="top" class="home">
+    <h1><a href="/" id="logo">go<span>seek</span></a></h1>
+    <form id="form" autocomplete="off" role="search">
+      <div class="box">
+        <input id="q" name="q" type="search" placeholder="Search the crawled pages…"
+               aria-label="Search" aria-autocomplete="list" aria-controls="suggest" autofocus>
+        <button type="submit">Search</button>
+        <ul id="suggest" role="listbox" hidden></ul>
+      </div>
+    </form>
+    <p id="tagline">Crawler · inverted index · BM25 + PageRank · trie autocomplete · BK-tree spelling · LRU cache</p>
+  </header>
+
+  <section id="meta" hidden></section>
+  <ol id="results"></ol>
+  <nav id="pager" hidden>
+    <button id="prev" type="button">← Previous</button>
+    <span id="pageinfo"></span>
+    <button id="next" type="button">Next →</button>
+  </nav>
+  <footer id="stats"></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
