@@ -1,0 +1,9 @@
+# Render blueprint: New → Blueprint → pick this repo. Free plan, no database, no secrets.
+# The image serves the committed index (data/index.gob); Render sets PORT, which goseek reads.
+services:
+  - type: web
+    name: goseek
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    autoDeploy: true

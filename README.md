@@ -128,6 +128,13 @@ choose what to follow. Keep `-delay` polite.
 docker compose up --build    # serves data/index.gob on http://localhost:8080
 ```
 
+### Deploying for free
+
+[`render.yaml`](render.yaml) deploys the image to Render's free plan (New → Blueprint →
+this repo). No database or secrets: the image carries the index and is read-only. Render
+sets `PORT`, which `serve` uses instead of `-addr`. Free instances sleep when idle, so the
+first request after a while takes 30–60 s.
+
 ## HTTP API
 
 | Endpoint | Description |
