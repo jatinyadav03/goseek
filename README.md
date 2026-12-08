@@ -1,5 +1,10 @@
 # goseek
 
+**Live demo:** https://goseek.onrender.com — try `gorutine chanel` (a typo on purpose) or
+`garbage collector`, and open "why this rank?" on a result. It searches ~500 pages of Go
+documentation crawled into the committed index. Hosted on Render's free plan, so the first
+load after it has been idle takes 30–60 s.
+
 A web search engine built from scratch in Go: a polite concurrent crawler,
 an inverted index with BM25 ranking, PageRank, trie autocomplete, BK-tree spelling
 correction and an LRU query cache, served through a JSON API and a web UI.
